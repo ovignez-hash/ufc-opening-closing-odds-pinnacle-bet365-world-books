@@ -1,6 +1,6 @@
 # 🥊 UFC Opening & Closing Odds — Pinnacle, bet365 & 6 World Books
 
-**20 fights from 2021 to 2026**, cut from the full file: the same 103 columns, the rows copied byte for byte, and the Pinnacle props of the same fights.
+**20 fights from 2021 to 2026**, cut from the full file: the same 106 columns, the rows copied byte for byte, and the Pinnacle props of the same fights.
 
 The full dataset puts **the opening and the closing odds of Pinnacle, bet365 and 6 world books side by side, fight by fight**: William Hill, bwin, Betway, Betfair Exchange, SBOBET and 1xBet. The moneyline for every book and the total rounds for four of them, **each price with the time it was recorded**, decimal odds, Pinnacle's yes/no props (method of victory, goes the distance, rounds) and the official results.
 
@@ -17,10 +17,10 @@ UFC 334 — Uroš Medić vs Kevin Holland, 14 November 2026, a draw after three 
 | Book | Medić | Holland | Total rounds | Over | Under |
 |---|---:|---:|---:|---:|---:|
 | Pinnacle | 1.645 | 2.38 | 1.5 | 2.18 | 1.724 |
-| bet365 | 1.625 | 2.35 | 1.5 | 2.25 | 1.625 |
+| bet365 | 1.625 | 2.35 | – | – | – |
 | William Hill | 1.6173 | 2.3 | – | – | – |
 | bwin | 1.5882 | 2.4 | – | – | – |
-| Betway | 1.6135 | 2.3 | 1.5 | 2.2 | 1.6135 |
+| Betway | 1.6135 | 2.3 | – | – | – |
 | Betfair Exchange | 1.6579 | 2.48 | – | – | – |
 | SBOBET | 1.4902 | 2.63 | – | – | – |
 | 1xBet | 1.5917 | 2.37 | – | – | – |
@@ -34,9 +34,9 @@ Decimal odds. Betfair Exchange is an exchange: its two prices carry almost no ma
 | | |
 |---|---|
 | Fights | 20, from 2021 to 2026 |
-| Prices | 832, each with the time it was recorded |
+| Prices | 814, each with the time it was recorded |
 | Books | Pinnacle, bet365, William Hill, bwin, Betway, Betfair Exchange, SBOBET, 1xBet |
-| Files | `UFC_World_Opening_Closing_Odds_2021-2026_SAMPLE.csv` (103 columns) and `UFC_World_Props_Opening_Closing_2025-2026_SAMPLE.csv` (236 prop rows), semicolon-separated, UTF-8 with BOM |
+| Files | `UFC_World_Opening_Closing_Odds_2021-2026_SAMPLE.csv` (106 columns) and `UFC_World_Props_Opening_Closing_2025-2026_SAMPLE.csv` (236 prop rows), semicolon-separated, UTF-8 with BOM |
 
 | Date | Fight | Why it is here | Result | Books, closing / opening ML | Prop rows |
 |---|---|---|---|---:|---:|
@@ -44,13 +44,13 @@ Decimal odds. Betfair Exchange is an exchange: its two prices carry almost no ma
 | 10 Jul 2021 | Dustin Poirier vs Conor McGregor | UFC 264 McGregor trilogy, doctor's stoppage in round 1 | Dustin Poirier, TKO (doctor) R1 | 1 / 1 | 0 |
 | 2 Jul 2022 | Alexander Volkanovski vs Max Holloway | UFC 276 featherweight title | Alexander Volkanovski, U-DEC R5 | 1 / 1 | 0 |
 | 12 Nov 2022 | Israel Adesanya vs Alex Pereira | UFC 281 middleweight title, KO/TKO in round 5 | Alex Pereira, KO/TKO R5 | 1 / 1 | 0 |
-| 8 Apr 2023 | Alex Pereira vs Israel Adesanya | UFC 287 main event, first event with bet365 (April 2023) | Israel Adesanya, KO/TKO R2 | 2 / 1 | 0 |
-| 21 Oct 2023 | Islam Makhachev vs Alexander Volkanovski | UFC 294 lightweight title, KO/TKO in round 1 | Islam Makhachev, KO/TKO R1 | 2 / 2 | 0 |
-| 1 Jun 2024 | Islam Makhachev vs Dustin Poirier | UFC 302 lightweight title | Islam Makhachev, SUB R5 | 2 / 2 | 0 |
+| 8 Apr 2023 | Alex Pereira vs Israel Adesanya | UFC 287 main event, first event with bet365 (April 2023): its last price before the fight | Israel Adesanya, KO/TKO R2 | 1 / 1 | 0 |
+| 21 Oct 2023 | Islam Makhachev vs Alexander Volkanovski | UFC 294 lightweight title, KO/TKO in round 1 | Islam Makhachev, KO/TKO R1 | 1 / 1 | 0 |
+| 1 Jun 2024 | Islam Makhachev vs Dustin Poirier | UFC 302 lightweight title | Islam Makhachev, SUB R5 | 1 / 1 | 0 |
 | 26 Oct 2024 | Ilia Topuria vs Max Holloway | UFC 308 featherweight title | Ilia Topuria, KO/TKO R3 | 2 / 2 | 0 |
-| 28 Jun 2025 | Ilia Topuria vs Charles Oliveira | UFC 317 lightweight title | Ilia Topuria, KO/TKO R1 | 2 / 2 | 0 |
-| 27 Sep 2025 | Carlos Ulberg vs Dominick Reyes | first event with Pinnacle's yes/no props, September 2025 | Carlos Ulberg, KO/TKO R1 | 2 / 2 | 22 |
-| 15 Nov 2025 | Jack Della Maddalena vs Islam Makhachev | UFC 322 welterweight title | Islam Makhachev, U-DEC R5 | 2 / 2 | 0 |
+| 28 Jun 2025 | Ilia Topuria vs Charles Oliveira | UFC 317 lightweight title | Ilia Topuria, KO/TKO R1 | 1 / 1 | 0 |
+| 27 Sep 2025 | Carlos Ulberg vs Dominick Reyes | first event with Pinnacle's yes/no props, September 2025 | Carlos Ulberg, KO/TKO R1 | 1 / 2 | 22 |
+| 15 Nov 2025 | Jack Della Maddalena vs Islam Makhachev | UFC 322 welterweight title | Islam Makhachev, U-DEC R5 | 1 / 2 | 0 |
 | 11 Jul 2026 | Conor McGregor vs Max Holloway | UFC 329, Pinnacle only | Max Holloway, KO/TKO R1 | 1 / 1 | 26 |
 | 18 Jul 2026 | Dricus Du Plessis vs Kamaru Usman | first event with SBOBET, July 2026 | Dricus Du Plessis, U-DEC R5 | 3 / 3 | 26 |
 | 19 Sep 2026 | Gable Steveson vs Sean Sharaf | first 1xBet closing price, September 2026 | Sean Sharaf, KO/TKO R1 | 4 / 6 | 18 |
@@ -69,14 +69,14 @@ Decimal odds. Betfair Exchange is an exchange: its two prices carry almost no ma
 
 | Book | First closing price | Fights with a closing moneyline |
 |---|---|---:|
-| Pinnacle | January 16, 2021 | 3,095 |
-| bet365 | April 8, 2023 | 1,748 |
-| SBOBET | July 18, 2026 | 96 |
-| Betfair Exchange | September 19, 2026 | 69 |
-| Betway | September 19, 2026 | 50 |
-| 1xBet | September 19, 2026 | 16 |
-| William Hill | September 26, 2026 | 49 |
-| bwin | October 17, 2026 | 38 |
+| Pinnacle | January 16, 2021 | 3,081 |
+| bet365 | April 8, 2023 | 631 |
+| SBOBET | July 18, 2026 | 93 |
+| Betfair Exchange | September 19, 2026 | 68 |
+| Betway | September 19, 2026 | 41 |
+| 1xBet | September 19, 2026 | 8 |
+| William Hill | September 26, 2026 | 42 |
+| bwin | October 17, 2026 | 33 |
 
 Year-by-year coverage of every book, opening and closing, is in the README.
 
@@ -84,13 +84,13 @@ Year-by-year coverage of every book, opening and closing, is in the README.
 
 ## Said plainly
 
-- **Pinnacle prices almost every fight from January 2021.** It opens a median 12.6 days before its close and closes a median 1 minute before the fight.
-- **bet365 starts in April 2023**, and its coverage has gaps: bet365 prices 64% of the 2023 fights (from April), 91% in 2024, 95% in 2025 and 85% in 2026; it has an opening on 16% of the 2023 fights, 38% in 2024, 74% in 2025 and 88% in 2026; its totals are thin before 2026 (3% in 2023, 14% in 2024, 30% in 2025, then 86%).
-- **William Hill, bwin, Betway, Betfair Exchange, SBOBET and 1xBet start between July and October 2026**: together they price 173 fights (130 with a closing price).
-- **1xBet has no opening moneyline** (its totals have one), and its closing moneylines are stamped a median 39 hours before the fight. William Hill, bwin, Betfair Exchange and SBOBET price the moneyline only.
+- **Pinnacle prices almost every fight from January 2021.** It opens a median 12.8 days before its close and closes a median 1 minute before the fight.
+- **bet365 starts in April 2023**, and its pre-match coverage has gaps: a pre-match opening on 5% of the 2023 fights, 18% in 2024, 31% in 2025 and 88% in 2026, and a pre-match closing on 2%, 11%, 27% and 79%; its totals are thin before 2026 (2% in 2023, 10% in 2024, 22% in 2025, then 66%). The last price of its in-play market before the fight has its own columns (1,158 fights, mostly from 2023 to 2025).
+- **William Hill, bwin, Betway, Betfair Exchange, SBOBET and 1xBet start between July and October 2026**: together they price 173 fights (124 with a closing price).
+- **1xBet has no opening moneyline** (its totals have one), and its closing moneylines are stamped a median 95 minutes before the fight. William Hill, bwin, Betfair Exchange and SBOBET price the moneyline only.
 - **The last event, 21 November 2026, carries Pinnacle only**: the other books stop on 14 November.
 - **1 fight carries no price at all**: a late change of opponent in 2026.
-- **No Contender Series, no Road to UFC tournament nights, no cancelled bouts, no live odds.** One opening and one closing price per book and market.
+- **No Contender Series, no Road to UFC tournament nights, no cancelled bouts, no odds recorded during a fight.** One opening and one closing price per book and market.
 
 ---
 
